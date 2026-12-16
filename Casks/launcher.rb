@@ -5,15 +5,15 @@
 # 因此**不要手改 tap 仓库里的那份**——下次发版会被本模板覆盖。
 # 详见同目录 README.md。
 cask "launcher" do
-  version "0.3.5"
+  version "0.3.6"
 
   # 两个架构各自出包（产物名见 electron-builder.yml 的 artifactName），故 url / sha256 按架构分支
   arch arm: "arm64", intel: "x64"
 
   # 产物托管在 Cloudflare R2：文件名带版本号，规避 cdn 按文件名缓存导致的「装到旧版本」
   url "https://repo.iskill.site/launcher/Launcher-#{version}-#{arch}.zip"
-  sha256 arm:   "81aeb9306bc09f4f7229ce2cbd97a9ae54860275dd0cc59ebba17c73a1c9902a",
-         intel: "366ee1f896cdad1fe24570a43427a434b64068cff77b01bc184a25d86bfe8941"
+  sha256 arm:   "709d3013b39033315bc9f4e67ab3fdea5916d5b7da349bb030a8360431d3e47e",
+         intel: "13d41e876f4f013c06314ce57310d2b0b88515d3332f1527a691c356c7c90780"
 
   name "Launcher"
   desc "macOS local service manager for launchd, crontab and port services"
