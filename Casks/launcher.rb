@@ -12,8 +12,8 @@ cask "launcher" do
 
   # 产物托管在 Cloudflare R2：文件名带版本号，规避 cdn 按文件名缓存导致的「装到旧版本」
   url "https://repo.iskill.site/launcher/Launcher-#{version}-#{arch}.zip"
-  sha256 arm:   "709d3013b39033315bc9f4e67ab3fdea5916d5b7da349bb030a8360431d3e47e",
-         intel: "13d41e876f4f013c06314ce57310d2b0b88515d3332f1527a691c356c7c90780"
+  sha256 arm:   "e3d14adec6ea27d7c1dcd7f514d112d4edadd8411e0aece6c9e4d4ce08c3765d",
+         intel: "60fc26b461fcdcdffd79fcd307f26fec49034136eb6d0651fe6986dfe43a2f4b"
 
   name "Launcher"
   desc "macOS local service manager for launchd, crontab and port services"
